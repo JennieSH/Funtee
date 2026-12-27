@@ -7,10 +7,7 @@ An website for users to learn Mandarin Phonetic Symbols and create their own fla
 
 ## Demo
 
-Here is a working live demo: [https://dawan-bfa08.firebaseapp.com/](https://dawan-bfa08.firebaseapp.com)
-
-Test User : test@funtee.com
-Password : 123456
+The live demo is no longer in service. See [Features and Demo](#Features-and-Demo) below for screenshots and GIFs.
 
 ## Table of Content
 * [Technologies](#Technologies)
